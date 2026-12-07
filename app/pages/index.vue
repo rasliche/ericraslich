@@ -1,4 +1,4 @@
 <template>
-    <a href="/">Home</a>
+    <ULink to="/">Home</ULink>
     <h1>Hello World</h1>
 </template>

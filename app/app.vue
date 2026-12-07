@@ -1,6 +1,8 @@
 <template>
   <UApp>
-    <UHeader title="Eric Raslich" />
+    <UHeader title="Eric Raslich">
+      <NuxtLink to="/blog">Writes</NuxtLink>
+    </UHeader>
     <UMain>
       <NuxtLayout>
         <NuxtPage />
