@@ -1,13 +1,24 @@
-# Misc
-*.log
-npm-debug.*
-*.swp
-.DS_store
-.env
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
 .cache
-.netlify
+dist
 
-# Node modules and output
+# Node dependencies
 node_modules
-_site
-.DS_store
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
