@@ -1,7 +1,7 @@
 <template>
   <UApp>
     <UHeader title="Eric Raslich">
-      <NuxtLink to="/blog">Writes</NuxtLink>
+      <ULink to="/blog">Writes</ULink>
     </UHeader>
     <UMain>
       <NuxtLayout>
@@ -9,7 +9,7 @@
       </NuxtLayout>
     </UMain>
     <UFooter>
-      <p>Made with 🌊 by <NuxtLink to="https://linkedin.com/in/ericraslich">@rasliche</NuxtLink></p>
+      <p>Made with ☕️ 🌊 🐕 by <ULink to="https://linkedin.com/in/ericraslich">@rasliche</ULink></p>
     </UFooter>
   </UApp>
 </template>
