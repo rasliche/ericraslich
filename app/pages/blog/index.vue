@@ -8,7 +8,7 @@
             <date>{{ post.meta.date }}</date>
         </li>
     </ul>
-    {{  posts }}
+    {{ posts }}
 </UPage>
 </template>
 
