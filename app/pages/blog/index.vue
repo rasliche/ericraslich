@@ -5,9 +5,10 @@
     <ul>
         <li v-for="post in posts" :key="post.path">
             <ULink :to="post.path">{{ post.title }}</ULink>
+            <date>{{ post.meta.date }}</date>
         </li>
     </ul>
-    <!-- {{  posts }} -->
+    {{  posts }}
 </UPage>
 </template>
 
